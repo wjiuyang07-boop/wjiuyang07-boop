@@ -37,6 +37,5 @@ Built a proprietary, native C++ RTSP processing architecture (*FFmpeg HW Decode 
 Specialized in high-stakes C++ media engineering, low-latency edge pipeline architecture, and performance optimization for budget hardware.
 
 * **Upwork**: Available for technical consulting and edge AI pipeline design.
-* **Email**: `wjiuyang07@gmail.com`
 
 * <img width="1849" height="973" alt="20260723141509_243_172" src="https://github.com/user-attachments/assets/e6690d14-2397-4e0c-8b03-6248e6018aa1" />
