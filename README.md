@@ -11,8 +11,8 @@ Built a proprietary, native C++ RTSP processing architecture (*FFmpeg HW Decode 
 
 | Hardware Target | Concurrent RTSP Streams | Total Benchmark FPS | Memory Strategy | CPU Overhead |
 | :--- | :--- | :--- | :--- | :--- |
-| **NVIDIA GTX 1650** | **9 Channels** (1080p) | **120 FPS** | Zero-Copy DMA-BUF | **< 3%** |
-| **Jetson Xavier NX** | **6 Channels** (1080p) | **85 FPS** | Unified NvBufSurface | **< 5%** |
+| **NVIDIA GTX 1650** | **9 Channels** (1080p) | **120 FPS** | Zero-Copy DMA-BUF | **< 15%** |
+| **Jetson Xavier NX** | **6 Channels** (1080p) | **85 FPS** | Unified NvBufSurface | **< 15%** |
 
 ---
 
@@ -27,7 +27,7 @@ Built a proprietary, native C++ RTSP processing architecture (*FFmpeg HW Decode 
 ## 🧰 Tech Stack
 
 * **Languages & APIs**: Modern C++ (C++17/20), CUDA, Boost.Asio, C API
-* **Media & Streaming**: FFmpeg (Libav source level), RTSP, WebRTC, SRT, WHEP, V4L2 DMA-BUF
+* **Media & Streaming**: FFmpeg (Libav source level), RTSP, WebRTC, SRT, V4L2 DMA-BUF
 * **Edge AI & Acceleration**: NVIDIA Jetson, DeepStream, TensorRT (TensorRT-Alpha integration), EGLImage, NvBufSurface
 
 ---
