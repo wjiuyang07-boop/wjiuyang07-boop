@@ -7,7 +7,10 @@
 
 ## 🚀 High-Performance Native C++ Engine Benchmarks
 
-Built a proprietary, native C++ RTSP processing architecture (*FFmpeg HW Decode + V4L2 DMA-BUF + TensorRT-Alpha*) running entirely on the GPU with unified memory.
+* *Zero-Copy Pipeline*: Direct hardware video decoding (NVDEC) $\rightarrow$ CUDA memory layout conversion $\rightarrow$ TensorRT AI inference without CPU-GPU memory shuffling.
+* *Pre-Recording Engine*: Built a multi-threaded Lock-Free Ring Buffer delivering zero-packet-loss pre-event video buffering.
+* *Fast Snapshots & Alerts*: Parallel execution for high-speed frame snapshots and dynamic event triggering without delaying the main streaming loop.
+* *Rock-Solid Stability*: Replaced memory-leaking and crash-prone framework wrappers (SIGSEGV during state transitions) with a lightweight, native C++ state machine.
 
 | Hardware Target | Concurrent RTSP Streams | Total Benchmark FPS | Memory Strategy | CPU Overhead |
 | :--- | :--- | :--- | :--- | :--- |
