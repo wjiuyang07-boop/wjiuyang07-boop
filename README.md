@@ -3,6 +3,11 @@
 
 14+ years of experience engineering high-throughput, low-latency media pipelines. I specialize in solving memory bottlenecks, pipeline state crashes, and hardware frame drops on NVIDIA Jetson and Edge GPUs.
 
+## Demo Video
+* **4K Small Target Tracking**:https://www.youtube.com/watch?v=LUXfiVsKc5w&list=PLAko5E44ybdg&index=6
+* **YOLOv8 + PP-OCRv4 Zero-Copy ANPR**:https://www.youtube.com/watch?v=Io90uWxddWM&list=PLAko5E44ybdg&index=3
+* **C++ Nvidia GTX 1650 9-ch RTSP TensorRT Zero-Copy Benchmark (less than 15% CPU)**:https://www.youtube.com/watch?v=scuMynhQCMY&list=PLAko5E44ybdg&index=1
+
 ---
 
 ## 🚀 High-Performance Native C++ Engine Benchmarks
@@ -42,8 +47,3 @@ Specialized in high-stakes C++ media engineering, low-latency edge pipeline arch
 * **Upwork**: Available for technical consulting and edge AI pipeline design.
 
 * <img width="1849" height="973" alt="20260723141509_243_172" src="https://github.com/user-attachments/assets/e6690d14-2397-4e0c-8b03-6248e6018aa1" />
-
-## Demo Video
-* **4K Small Target Tracking**:https://www.youtube.com/watch?v=LUXfiVsKc5w&list=PLAko5E44ybdg&index=6
-* **YOLOv8 + PP-OCRv4 Zero-Copy ANPR**:https://www.youtube.com/watch?v=Io90uWxddWM&list=PLAko5E44ybdg&index=3
-* **C++ Nvidia GTX 1650 9-ch RTSP TensorRT Zero-Copy Benchmark (less than 15% CPU)**:https://www.youtube.com/watch?v=scuMynhQCMY&list=PLAko5E44ybdg&index=1
